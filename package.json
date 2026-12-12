@@ -1,0 +1,9 @@
+{
+  "name": "hotel-runner",
+  "version": "1.0.0",
+  "description": "Runs a small pretend hotel for a day through the hotel API",
+  "main": "hotel.js",
+  "scripts": { "start": "node hotel.js", "peek": "node hotel.js peek", "resume": "node hotel.js resume" },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
